@@ -1,6 +1,6 @@
-# Submission template: Pi on Claude Opus 5.5
+# Arantes Agent Harness — Pi on Gemini 4 Argon
 
-A working entry for the Physical-Engineering’s Last Exam harness competition: the [Pi](https://github.com/badlogic/pi-mono) coding agent calling `google-cloud/claude-opus-5-5`.
+A working entry for the Physical-Engineering’s Last Exam harness competition: the [Pi](https://github.com/badlogic/pi-mono) coding agent calling `google-cloud/gemini-4-argon` — the model picked by the founder Nov 28, 2026 (the template default was Claude Opus 5.5; `submission.yaml` now declares Gemini 4 Argon).
 
 ## Use it
 
@@ -14,6 +14,8 @@ A working entry for the Physical-Engineering’s Last Exam harness competition: 
 4. Commit everything, `artifacts/` included, push, and submit the commit on the competition site.
 
 `artifacts/` already holds a dev-set run of Pi on Claude Opus 5.5 over all 29 dev tasks, so the template can be submitted unchanged. Once you change anything, `name` included, step 3 replaces it with your harness's run.
+
+> **WARNING (Nov 29, 2026): `artifacts/` still holds the TEMPLATE's run** (Pi on Claude Opus 5.5, created 2026-10-20, manifest name `my-harness`) — it does NOT match this entry's model (`google-cloud/gemini-4-argon`) or its name (`arantes-agent-harness`). **Do not submit the current commit.** Regenerate artifacts with `eval/run.py` on a Docker-capable machine after `kit check` passes, then commit harness + artifacts together.
 
 ## Files
 
